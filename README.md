@@ -1,17 +1,69 @@
-# planora
+# 📊 Planora
 
-A new Flutter project.
+**Planora** is a smart, full-featured productivity companion built to help users organize daily workflows, track completion metrics in real time, and manage user accounts securely[cite: 12, 13, 14].
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Key Features
 
-A few resources to get you started if this is your first Flutter project:
+- 📝 **Task Management:** Create, track, and manage pending vs. completed tasks seamlessly.
+- 📈 **Progress Analytics:** Visual productivity dashboard calculating real-time completion percentages and task statistics.
+- 👤 **User Authentication & Profile:** Secure user login state management and personal profile dashboard[cite: 13].
+- 🧭 **Bottom Navigation:** Smooth tab switching between Tasks, Analytics, and Profile screens.
+- 🌐 **Cross-Platform Web App:** Deployed live as a responsive web app via GitHub Pages[cite: 12].
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Tech Stack
+
+- **Framework:** Flutter (Web & Mobile)
+- **Language:** Dart
+- **UI Design:** Material Design 3 with custom gradient aesthetics
+- **Deployment:** GitHub Pages
+
+---
+
+## 🏗️ Project Structure
+
+lib/
+├── models/         # Task and user profile data models
+├── screens/        # Tasks, Progress Analytics, and Profile screens
+├── widgets/        # Progress indicators, task lists, and navbar
+└── main.dart       # Main app router and state initialization
+
+---
+
+## 🚀 How to Run Locally
+
+### Prerequisites
+- Flutter SDK installed
+- Dart SDK
+- Chrome browser or mobile emulator
+
+### Steps
+
+1. **Clone the repository:**
+   git clone https://github.com/Ddivya11/Planora.git
+
+2. **Navigate to the project folder:**
+   cd Planora
+
+3. **Fetch dependencies:**
+   flutter pub get
+
+4. **Run the web application:**
+   flutter run -d chrome
+
+---
+
+## 🌐 Live Application
+
+Try Planora live in your browser:  
+👉 [Planora Live Web App](https://ddivya11.github.io/Planora/)
+
+---
+
+## 👩‍💻 Developed By
+
+**Divya Teja Tummalapudi**  
+BSc Computer Science | Andhra Loyola College[cite: 13]
